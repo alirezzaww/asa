@@ -1,0 +1,11 @@
+name = "lean_itp_tests"
+version = "0.1.0"
+
+[[lean_exe]]
+name = "check"
+root = "Check"
+supportInterpreter = true
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
